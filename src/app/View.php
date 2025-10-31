@@ -27,6 +27,10 @@ class View
 			throw new ViewNotFoundException();
 		}
 
+		foreach ($this->params as $key => $value) {
+			$$key = $value;
+		}
+
 		ob_start();
 
 		include $viewPath;
