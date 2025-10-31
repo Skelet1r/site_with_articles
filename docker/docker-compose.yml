@@ -9,6 +9,7 @@ services:
     working_dir: /var/www/
     volumes:
       - ../src:/var/www
+      - ../Views:/var/www/Views
   db:
     image: mysql:8.1.0    #check the mysql version you need for your project
     environment:
