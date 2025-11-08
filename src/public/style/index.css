@@ -1,7 +1,51 @@
-*{
-	background-color: aqua;
+.header {
+    border: 1px solid black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
 }
 
-h1 {
-	color:blue;
+
+.header > nav {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.header > nav > a,
+.header > nav > form > input {
+	display: block;
+	padding: 1em;
+	text-decoration: none;
+	color: black
+}
+
+.header > nav > a:hover {
+	background-color: #EDEDED;
+}
+
+
+
+.navbar {
+    display: flex;
+    background-color: #260B0B;
+}
+
+.nav-list {
+    display: flex
+}
+
+.nav-list a {
+    display: block;
+    padding: 1em;
+    text-decoration: none;
+    color: white;
+}
+
+.nav-list a:hover {
+    background-color: #3B1111;
+}
+
+.nav-btn {
+    display: none;
 }
