@@ -1,0 +1,9 @@
+<link rel="stylesheet" href="style/header.css">
+<div class="header">				
+	<h2>Сайт со статьями</h2>
+	<div>
+		<a href="#">Войти</a>
+		<a href="#">Зарегистрироваться</a>
+		<a href="#">Главная</a>
+	</div>
+</div>

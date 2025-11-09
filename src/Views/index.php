@@ -11,14 +11,7 @@
 	<title>Document</title>
 </head>
 <body>
-	<div class="header">				
-	<h2>Сайт со статьями</h2>
-	<div>
-		<a href="#">Войти</a>
-		<a href="#">Зарегистрироваться</a>
-		<a href="#">Главная</a>
-	</div>
-	</div>
+	<?php require_once VIEW_PATH . '/components/header.php'?>
 	<div class="main-content">
 		<div class="left-bar">
 

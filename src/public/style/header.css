@@ -1,0 +1,25 @@
+.header {
+  border: 1px solid black;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  box-sizing: border-box;
+  
+}
+
+.header > div {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.header > div > a,
+.header > h2 {
+  display: flex;              
+  align-items: center;        
+  padding: 1em;
+  text-decoration: none;
+}
+
+.header > div > a:hover {
+  text-decoration: underline;
+}
