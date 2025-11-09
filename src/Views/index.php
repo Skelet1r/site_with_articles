@@ -12,15 +12,41 @@
 </head>
 <body>
 	<div class="header">				
-		<h1>Сайт со статьями</h1>
-		<nav>
-			<form action="#">
-				<input type="search" placeholder="search">
-			</form>
-			<a href="#"><h3>Войти</h3></a>
-			<a href="#"><h3>Зарегистрироваться</h3></a>
-			<a href="#"><h3>Главная</h3></a>
-		</nav>
+	<h2>Сайт со статьями</h2>
+	<div>
+		<a href="#">Войти</a>
+		<a href="#">Зарегистрироваться</a>
+		<a href="#">Главная</a>
+	</div>
+	</div>
+	<div class="main-content">
+		<div class="left-bar">
+
+		</div>
+		
+		<div class="content">
+			<div class="article">
+				<a href="#"><h1>Как писать хороший код</h1></a>
+				<a href="#"><h3>Подробнее...</h3></a>
+			</div>
+			<div class="article">
+				<a href="#"><h1>Как писать хороший код</h1></a>
+				<a href="#"><h3>Подробнее...</h3></a>
+			</div>		
+			<div class="article">
+				<a href="#"><h1>Как писать хороший код</h1></a>
+				<a href="#"><h3>Подробнее...</h3></a>
+			</div>		
+			<div class="article">
+				<a href="#"><h1>Как писать хороший код</h1></a>
+				<a href="#"><h3>Подробнее...</h3></a>
+			</div>
+			
+		</div>
+		
+		<div class="right-bar">
+
+		</div>
 	</div>
 </body>
 </html>
