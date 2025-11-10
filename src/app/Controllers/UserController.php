@@ -10,4 +10,9 @@ class UserController
 	{
 		return View::make('register')->render();
 	}
+
+	public function login(): string 
+	{
+		return View::make('login')->render();
+	}
 }

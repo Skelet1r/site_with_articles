@@ -13,3 +13,8 @@ form {
 	border-width: 2px;
 	padding: 20px;
 }
+
+h1 {
+	padding-top: 10px;
+	padding-bottom: 10px;
+}
